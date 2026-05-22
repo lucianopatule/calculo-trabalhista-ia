@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Ambiente / segredos
+.env
+.venv/
+venv/
+env/
+
+# Dados de causas (PII) — NUNCA versionar
+*.PJC
+*.pjc
+causas/
+dados_clientes/
+
+# SO / editor
+.DS_Store
+Thumbs.db
